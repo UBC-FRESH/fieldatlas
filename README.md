@@ -11,18 +11,23 @@ formats, public-safe examples, and workflow discipline.
 
 ## Current Status
 
-This repository is in Phase 0 bootstrap. It currently contains:
+This repository has completed Phase 0 bootstrap and is developing the Phase 1
+iOS app shell. It currently contains:
 
 - a Swift Package Manager core library under `src/fieldatlas_core`;
-- package-backed tests under `tests/fieldatlas_core_tests`;
-- a placeholder iOS app shell note under `app/fieldatlas_ios`;
+- a Swift Package Manager app-shell library under `app/fieldatlas_ios/sources`;
+- package-backed tests under `tests/`;
+- a native SwiftUI app entrypoint under `app/fieldatlas_ios/app`;
+- a bundled synthetic sample package manifest;
 - project governance in `AGENTS.md`, `ROADMAP.md`, and `CHANGE_LOG.md`;
 - planning notes under `planning/`;
 - lightweight documentation under `docs/`; and
 - GitHub Actions CI for Swift package validation.
 
-The app does not yet include a shipped iOS UI, map renderer, location tracking,
-or geospatial PDF parser. Those surfaces are roadmap work, not current
+The Phase 1 app shell can load bundled sample package metadata, list packages,
+show package details, and open a non-rendering viewer placeholder. It does not
+yet include real map rendering, location tracking, user-selected package import,
+or geospatial PDF parsing. Those surfaces are roadmap work, not current
 capabilities.
 
 ## Development
@@ -33,9 +38,9 @@ On a machine with Swift installed:
 swift test
 ```
 
-The core package intentionally starts with format-neutral map package metadata.
-Native iOS UI, MapKit integration, and offline georeferencing behavior should be
-added behind explicit roadmap phases and issues.
+The package currently validates `FieldAtlasCore` and the SwiftUI app-shell
+target. A real simulator/device run requires a Mac/Xcode lane and a committed
+Xcode app target.
 
 ## Repository Workflow
 

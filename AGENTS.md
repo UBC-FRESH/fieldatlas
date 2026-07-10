@@ -14,23 +14,27 @@ provenance, and offline behavior are explicit.
 
 ## Current Repo State
 
-This repository is in Phase 0 bootstrap. It contains:
+This repository has completed Phase 0 bootstrap and is developing Phase 1. It
+contains:
 
 - `README.md`: concise public overview and current status.
 - `ROADMAP.md`: phase/task roadmap and issue tracker map.
 - `CHANGE_LOG.md`: append-only project narrative.
 - `planning/`: focused planning notes and design records.
-- `Package.swift`: Swift Package Manager manifest.
+- `Package.swift`: Swift Package Manager manifest for core and app-shell
+  targets.
 - `src/fieldatlas_core/`: importable Swift core library code.
-- `tests/fieldatlas_core_tests/`: package-backed tests.
-- `app/fieldatlas_ios/`: placeholder for native iOS app shell work.
+- `app/fieldatlas_ios/sources/`: package-compiled SwiftUI app-shell code.
+- `app/fieldatlas_ios/app/`: native SwiftUI app entrypoint for a future Xcode
+  target.
+- `tests/`: package-backed tests.
 - `docs/`: lightweight project documentation.
 - `.github/workflows/`: CI checks.
 - `tmp/`, `runtime/`, `local/`, and `outputs/`: ignored local working areas.
 
-Do not claim that FieldAtlas currently implements a production iOS UI, map
-renderer, geospatial PDF parser, offline tile engine, or location privacy model
-until a roadmap phase records that evidence.
+Do not claim that FieldAtlas currently implements a production iOS app, real
+map renderer, geospatial PDF parser, offline tile engine, user-selected package
+import, or location privacy model until a roadmap phase records that evidence.
 
 ## Working Principles
 

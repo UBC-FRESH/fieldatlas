@@ -1,0 +1,21 @@
+{
+  "identifier": "sample-forest-walk",
+  "title": "Sample Forest Walk",
+  "source": {
+    "name": "FieldAtlas synthetic fixture",
+    "citation": "Synthetic public-safe FieldAtlas sample package",
+    "url": "https://example.org/fieldatlas/sample-forest-walk"
+  },
+  "layers": [
+    {
+      "identifier": "sample-trail-map",
+      "title": "Trail reference raster",
+      "contentKind": "georeferencedRaster"
+    },
+    {
+      "identifier": "sample-observation-points",
+      "title": "Observation points",
+      "contentKind": "annotation"
+    }
+  ]
+}

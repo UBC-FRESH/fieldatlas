@@ -14,3 +14,8 @@ Entries are newest last.
 - Activated Phase 1 on `feature/p1-ios-app-shell` with parent issue #7 and
   child issues #9, #8, #11, and #10 to build the first native iOS app shell
   around bundled sample map package browsing.
+- Added the Phase 1 app-shell implementation: a `FieldAtlasAppShell` SwiftPM
+  target, native SwiftUI app entrypoint source, bundled synthetic sample package
+  manifest, catalog/view-model code, package list/detail/viewer placeholder
+  views, app-shell tests, docs updates, and a CI build step for the app-shell
+  target.
