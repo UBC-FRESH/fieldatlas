@@ -21,5 +21,8 @@ jobs:
       - name: Show Swift version
         run: swift --version
 
+      - name: Build app shell target
+        run: swift build --target FieldAtlasAppShell
+
       - name: Test package
         run: swift test

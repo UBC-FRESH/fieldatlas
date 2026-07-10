@@ -13,16 +13,33 @@ let package = Package(
             name: "FieldAtlasCore",
             targets: ["FieldAtlasCore"]
         ),
+        .library(
+            name: "FieldAtlasAppShell",
+            targets: ["FieldAtlasAppShell"]
+        ),
     ],
     targets: [
         .target(
             name: "FieldAtlasCore",
             path: "src/fieldatlas_core"
         ),
+        .target(
+            name: "FieldAtlasAppShell",
+            dependencies: ["FieldAtlasCore"],
+            path: "app/fieldatlas_ios/sources",
+            resources: [
+                .process("resources"),
+            ]
+        ),
         .testTarget(
             name: "FieldAtlasCoreTests",
             dependencies: ["FieldAtlasCore"],
             path: "tests/fieldatlas_core_tests"
+        ),
+        .testTarget(
+            name: "FieldAtlasAppShellTests",
+            dependencies: ["FieldAtlasAppShell"],
+            path: "tests/fieldatlas_app_shell_tests"
         ),
     ]
 )

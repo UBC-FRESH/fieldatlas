@@ -44,17 +44,32 @@ Acceptance criteria:
 
 ## Phase 1: iOS App Shell
 
-Status: planned
+Status: complete
+
+Branch: `feature/p1-ios-app-shell`
+
+Parent issue: #7
 
 Goal: create the native iPhone app target and first usable offline-map browsing
 surface.
 
-Candidate tasks:
+Tasks:
 
-- Build a minimal SwiftUI app shell.
-- Add package import flow for local bundled sample packages.
-- Add a map list, map detail, and map viewer placeholder.
-- Define simulator/device validation expectations.
+- [x] P1.1 Native app source scaffold (#9)
+  - Add SwiftUI app source under `app/fieldatlas_ios`.
+  - Keep app code thin over `FieldAtlasCore` and app-shell view models.
+  - Document Mac/Xcode validation constraints.
+- [x] P1.2 Bundled sample package catalog (#8)
+  - Add a public-safe synthetic sample map package manifest.
+  - Add catalog/loader code that returns `FieldMapPackage` metadata.
+  - Cover successful sample loading in tests.
+- [x] P1.3 Browse/detail/viewer SwiftUI flow (#11)
+  - Add package list, package detail, and map viewer placeholder views.
+  - Show selected package and layer metadata without claiming real map
+    rendering.
+- [x] P1.4 Validation, docs, and closeout (#10)
+  - Update docs, planning notes, changelog, and CI for the app shell.
+  - Open and close out the Phase 1 PR after checks pass.
 
 ## Phase 2: Map Package Format
 
@@ -85,10 +100,9 @@ Candidate tasks:
 
 ## Detailed Next Steps Notes
 
-1. Merge PR #6 after final review and keep parent issue #1 open until the merge
-   is verified on `main`.
-2. Start Phase 1 from current `main` with a parent issue and feature branch.
-3. Create the native iOS app shell from a macOS/Xcode environment and wire it
-   to `FieldAtlasCore`.
-4. Keep first map-rendering, package-format, and location-permission work in
-   later explicit phases.
+1. Start Phase 2 from current `main` with a parent issue and feature branch.
+2. Define the first open FieldAtlas map package manifest contract before adding
+   user-selected import or persistent storage.
+3. Keep sample package fixtures public-safe and small enough for CI.
+4. Leave real map rendering and GPS/location permissions for later phases unless
+   Phase 2 explicitly changes that boundary.
