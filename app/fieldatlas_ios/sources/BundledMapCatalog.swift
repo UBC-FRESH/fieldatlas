@@ -14,10 +14,12 @@ public struct BundledMapCatalog: MapPackageCatalog {
     private let bundle: Bundle
     private let resourceName: String
 
-    public init(
-        bundle: Bundle = .module,
-        resourceName: String = "sample_forest_walk_manifest"
-    ) {
+    public init(resourceName: String = "sample_forest_walk_manifest") {
+        self.bundle = .module
+        self.resourceName = resourceName
+    }
+
+    public init(bundle: Bundle, resourceName: String = "sample_forest_walk_manifest") {
         self.bundle = bundle
         self.resourceName = resourceName
     }

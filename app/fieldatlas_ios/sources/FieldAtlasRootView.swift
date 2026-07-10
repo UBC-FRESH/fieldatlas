@@ -3,6 +3,7 @@ import SwiftUI
 public struct FieldAtlasRootView: View {
     @StateObject private var viewModel: PackageListViewModel
 
+    @MainActor
     public init(viewModel: PackageListViewModel = PackageListViewModel()) {
         _viewModel = StateObject(wrappedValue: viewModel)
     }
