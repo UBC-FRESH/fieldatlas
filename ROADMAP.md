@@ -6,7 +6,7 @@ and tasks once created.
 
 ## Phase 0: Repository Bootstrap
 
-Status: active
+Status: complete
 
 Branch: `feature/p0-bootstrap-scaffold`
 
@@ -17,19 +17,19 @@ initial tests, docs, CI, and issue workflow for the project.
 
 Tasks:
 
-- [ ] P0.1 Repository governance scaffold (#5)
+- [x] P0.1 Repository governance scaffold (#5)
   - Add `AGENTS.md`, `ROADMAP.md`, `CHANGE_LOG.md`, contribution docs, license,
     and ignored local working areas.
   - Define public-safe language and avoid proprietary-product claims.
-- [ ] P0.2 Swift package baseline (#2)
+- [x] P0.2 Swift package baseline (#2)
   - Add a minimal `FieldAtlasCore` Swift package target.
   - Add package-backed tests for initial map package metadata behavior.
   - Keep the core independent of UIKit, SwiftUI, and MapKit until the app shell
     phase needs those dependencies.
-- [ ] P0.3 Documentation and planning baseline (#4)
+- [x] P0.3 Documentation and planning baseline (#4)
   - Add project docs and a Phase 0 planning note.
   - Record current capabilities and explicit non-capabilities.
-- [ ] P0.4 CI and closeout (#3)
+- [x] P0.4 CI and closeout (#3)
   - Add GitHub Actions CI for Swift package validation.
   - Create the Phase 0 GitHub issue set.
   - Open the Phase 0 pull request once scaffold validation is complete.
@@ -85,7 +85,10 @@ Candidate tasks:
 
 ## Detailed Next Steps Notes
 
-1. Finish P0 scaffold files on `feature/p0-bootstrap-scaffold`.
-2. Run local validation where the host toolchain allows it.
-3. Create the Phase 0 parent and child GitHub issues using file-backed bodies.
-4. Push the branch and open the Phase 0 PR.
+1. Merge PR #6 after final review and keep parent issue #1 open until the merge
+   is verified on `main`.
+2. Start Phase 1 from current `main` with a parent issue and feature branch.
+3. Create the native iOS app shell from a macOS/Xcode environment and wire it
+   to `FieldAtlasCore`.
+4. Keep first map-rendering, package-format, and location-permission work in
+   later explicit phases.
