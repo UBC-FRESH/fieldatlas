@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "If you use FieldAtlas, please cite the repository."
+title: "FieldAtlas"
+authors:
+  - family-names: "UBC FRESH Lab"
+version: "0.1.0-alpha"
+license: "MIT"
+repository-code: "https://github.com/UBC-FRESH/fieldatlas"
