@@ -14,8 +14,7 @@ provenance, and offline behavior are explicit.
 
 ## Current Repo State
 
-This repository has completed Phase 0 bootstrap and is developing Phase 1. It
-contains:
+This repository has completed Phase 1 iOS app-shell work. It contains:
 
 - `README.md`: concise public overview and current status.
 - `ROADMAP.md`: phase/task roadmap and issue tracker map.

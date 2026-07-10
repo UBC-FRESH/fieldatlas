@@ -19,3 +19,6 @@ Entries are newest last.
   manifest, catalog/view-model code, package list/detail/viewer placeholder
   views, app-shell tests, docs updates, and a CI build step for the app-shell
   target.
+- Confirmed PR #12 macOS CI passed for `swift build --target FieldAtlasAppShell`
+  and `swift test`; local Swift validation remains unavailable on the Windows
+  host.

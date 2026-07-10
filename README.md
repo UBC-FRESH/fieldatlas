@@ -11,8 +11,8 @@ formats, public-safe examples, and workflow discipline.
 
 ## Current Status
 
-This repository has completed Phase 0 bootstrap and is developing the Phase 1
-iOS app shell. It currently contains:
+This repository has completed Phase 1 iOS app-shell work. It currently
+contains:
 
 - a Swift Package Manager core library under `src/fieldatlas_core`;
 - a Swift Package Manager app-shell library under `app/fieldatlas_ios/sources`;

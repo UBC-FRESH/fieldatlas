@@ -44,7 +44,7 @@ Acceptance criteria:
 
 ## Phase 1: iOS App Shell
 
-Status: active
+Status: complete
 
 Branch: `feature/p1-ios-app-shell`
 
@@ -55,19 +55,19 @@ surface.
 
 Tasks:
 
-- [ ] P1.1 Native app source scaffold (#9)
+- [x] P1.1 Native app source scaffold (#9)
   - Add SwiftUI app source under `app/fieldatlas_ios`.
   - Keep app code thin over `FieldAtlasCore` and app-shell view models.
   - Document Mac/Xcode validation constraints.
-- [ ] P1.2 Bundled sample package catalog (#8)
+- [x] P1.2 Bundled sample package catalog (#8)
   - Add a public-safe synthetic sample map package manifest.
   - Add catalog/loader code that returns `FieldMapPackage` metadata.
   - Cover successful sample loading in tests.
-- [ ] P1.3 Browse/detail/viewer SwiftUI flow (#11)
+- [x] P1.3 Browse/detail/viewer SwiftUI flow (#11)
   - Add package list, package detail, and map viewer placeholder views.
   - Show selected package and layer metadata without claiming real map
     rendering.
-- [ ] P1.4 Validation, docs, and closeout (#10)
+- [x] P1.4 Validation, docs, and closeout (#10)
   - Update docs, planning notes, changelog, and CI for the app shell.
   - Open and close out the Phase 1 PR after checks pass.
 
@@ -100,11 +100,9 @@ Candidate tasks:
 
 ## Detailed Next Steps Notes
 
-1. Implement P1 on `feature/p1-ios-app-shell` with parent issue #7 and child
-   issues #9, #8, #11, and #10.
-2. Keep the app shell focused on bundled sample package browsing, detail, and a
-   non-rendering viewer placeholder.
-3. Validate app-shell source through macOS CI where local Windows validation is
-   not available.
-4. Leave real map rendering, geospatial parsing, package import/storage, and
-   location permissions for later phases.
+1. Start Phase 2 from current `main` with a parent issue and feature branch.
+2. Define the first open FieldAtlas map package manifest contract before adding
+   user-selected import or persistent storage.
+3. Keep sample package fixtures public-safe and small enough for CI.
+4. Leave real map rendering and GPS/location permissions for later phases unless
+   Phase 2 explicitly changes that boundary.
